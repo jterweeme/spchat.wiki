@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="14.1">
-  <zoom_level>10</zoom_level>
+  <zoom_level>9</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>400</x>
-      <y>180</y>
-      <w>330</w>
-      <h>210</h>
+      <x>855</x>
+      <y>198</y>
+      <w>297</w>
+      <h>189</h>
     </coordinates>
     <panel_attributes>*Program*
 --
@@ -19,23 +19,24 @@ _+ Main(args: string[]): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>650</x>
-      <y>470</y>
-      <w>340</w>
-      <h>220</h>
+      <x>1080</x>
+      <y>459</y>
+      <w>261</w>
+      <h>81</h>
     </coordinates>
     <panel_attributes>*TcpMessage*
 --
---</panel_attributes>
+--
+_+ GetString(clientSocket: TcpClient): string_</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>880</x>
-      <y>150</y>
-      <w>430</w>
-      <h>270</h>
+      <x>1287</x>
+      <y>171</y>
+      <w>387</w>
+      <h>243</h>
     </coordinates>
     <panel_attributes>*Server*
 --
@@ -51,7 +52,7 @@ _+ GetServer(): Server_
 + IsUserOnline(username: string): bool
 - ListenForIncomingConnections(): void
 + RemoveClient(client: Client): void
-- Server(): Server
+- Server()
 + Start(port: int): void
 </panel_attributes>
     <additional_attributes/>
@@ -59,10 +60,10 @@ _+ GetServer(): Server_
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>720</x>
-      <y>300</y>
-      <w>180</w>
-      <h>30</h>
+      <x>1143</x>
+      <y>306</y>
+      <w>162</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>160.0;10.0;10.0;10.0</additional_attributes>
@@ -70,12 +71,184 @@ _+ GetServer(): Server_
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>240</x>
-      <y>530</y>
-      <w>350</w>
-      <h>250</h>
+      <x>342</x>
+      <y>801</y>
+      <w>360</w>
+      <h>126</h>
     </coordinates>
     <panel_attributes>*CommandInterpreter*
+--
+_ - _interpreter: CommandInterpreter_
+- _commandList: List&lt;ICommand&gt;
+--
+- CommandInterpreter()
+_+ GetInterpreter(): CommandInterpreter_
++ InterpretCommand(chatCommand: string): ICommand
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1188</x>
+      <y>594</y>
+      <w>135</w>
+      <h>81</h>
+    </coordinates>
+    <panel_attributes>*UserAccount*
+--
++ Username: string
++ Password: string
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1377</x>
+      <y>576</y>
+      <w>288</w>
+      <h>189</h>
+    </coordinates>
+    <panel_attributes>*Client*
+--
+- clientSocket: TcpClient
++ Authenticated: bool
++ BinaryStream: Stream
++ UserAccount: User
+--
+- StartClientThread(): void
++ Client(clientSocket: TcpClient)
+- ClientThread(): void
++ DisplayString(s: string): void
+- ProcessCommand(message: string): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>837</x>
+      <y>711</y>
+      <w>432</w>
+      <h>162</h>
+    </coordinates>
+    <panel_attributes>*ClientAuthenticator*
+--
+--
+_+ Authenticate(client: Client, username: string, password: string) bool_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>594</x>
+      <y>297</y>
+      <w>216</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>*ICommand*
+--
++ Command: string
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>495</x>
+      <y>27</y>
+      <w>315</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>*LoginCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
++ Login(client: Client, parameters: string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>693</x>
+      <y>198</y>
+      <w>27</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>180</x>
+      <y>279</y>
+      <w>315</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>*RegisterCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
+- Register(client: Client, parameters string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>486</x>
+      <y>333</y>
+      <w>126</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>120.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>270</x>
+      <y>495</y>
+      <w>387</w>
+      <h>189</h>
+    </coordinates>
+    <panel_attributes>*PrivateMessageCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
+- SendPrivateMessage(client: Client, parameters string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>603</x>
+      <y>396</y>
+      <w>27</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>747</x>
+      <y>432</y>
+      <w>297</w>
+      <h>171</h>
+    </coordinates>
+    <panel_attributes>*Database*
 --
 --</panel_attributes>
     <additional_attributes/>
