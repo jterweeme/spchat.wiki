@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>340</x>
+      <y>450</y>
+      <w>120</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>*Program*
+--
+--
+_+ Main(): void_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>510</x>
+      <y>360</y>
+      <w>460</w>
+      <h>250</h>
+    </coordinates>
+    <panel_attributes>*Form1*
+--
+- _clientSocket: TcpClient
+- _binaryStream: BinaryStream
+--
++ Form1()
+- exitToolStripMenuItem_Click(sender: object, e: EventArgs): void
+- connectToolStripMenuItem_Click(sender: object, e: EventArgs): void
+- ConnectToServer(serverAddress: string, port: int): void
+- GetMessageThread(): void
+- DisplayMessage(message: string): void
+- aboutToolStripMenuItem_Click(sender: object, e: EventArgs): void
+- ButtonSend_Click(sender: object, e: EventArgs): void
+- SendMessage(message: string): void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>450</x>
+      <y>480</y>
+      <w>80</w>
+      <h>30</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>60.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>260</x>
+      <y>650</y>
+      <w>370</w>
+      <h>210</h>
+    </coordinates>
+    <panel_attributes>*AboutBox1*
+--
++ AssemblyCompany: string
++ AssemblyCopyright: string
++ AssemblyDescription: string
++ AssemblyProduct: string
++ AssemblyTitle: string
++ AssemblyVersion: string
+--
++ AboutBox1()
+- okButton_Click(sender: object, e: EventArgs): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>880</x>
+      <y>670</y>
+      <w>410</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>*ConnectForm*
+--
+- _connectInformation: ConnectInformation
+--
++ ConnectForm(connectInformation: ConnectInformation)
+- ButtonCancel_Click(sender: object, e: EventArgs): void
+- ButtonConnect_Click(sender: object, e: EventArgs): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1080</x>
+      <y>500</y>
+      <w>180</w>
+      <h>80</h>
+    </coordinates>
+    <panel_attributes>*ConnectInformation*
+--
++ Port: int
++ ServerAddress: string
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1140</x>
+      <y>570</y>
+      <w>30</w>
+      <h>120</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;100.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>720</x>
+      <y>190</y>
+      <w>230</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>*BinaryStream*
+--
++ Reader: BinaryReader
++ Writer: BinaryWriter
+--
++ BinaryStream(stream: Stream)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>800</x>
+      <y>280</y>
+      <w>30</w>
+      <h>100</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>910</x>
+      <y>600</y>
+      <w>30</w>
+      <h>90</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>540</x>
+      <y>600</y>
+      <w>30</w>
+      <h>70</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>

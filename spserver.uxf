@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.1">
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>891</x>
+      <y>405</y>
+      <w>297</w>
+      <h>189</h>
+    </coordinates>
+    <panel_attributes>*Program*
+--
+_- Port: int_
+--
+_+ Main(args: string[]): void_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1323</x>
+      <y>378</y>
+      <w>387</w>
+      <h>243</h>
+    </coordinates>
+    <panel_attributes>*Server*
+--
++ Certificate: X509Certificate2
+- _clientList: List&lt;Client&gt;
+_- _server: Server_
+- _serverSocket: TcpListener
+--
++ BroadcastMessage(message: string): void
++ BroadcastChatMessage(from: client, message: string): void
+_+ GetServer(): Server_
++ GetUser(username: string): Client
++ IsUserOnline(username: string): bool
+- ListenForIncomingConnections(): void
++ RemoveClient(client: Client): void
+- Server()
++ Start(port: int): void
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1179</x>
+      <y>513</y>
+      <w>162</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>160.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>0</x>
+      <y>216</y>
+      <w>360</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*CommandInterpreter*
+--
+_ - _interpreter: CommandInterpreter_
+- _commandList: List&lt;ICommand&gt;
+--
+- CommandInterpreter()
+_+ GetInterpreter(): CommandInterpreter_
++ InterpretCommand(chatCommand: string): ICommand
+
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1260</x>
+      <y>1035</y>
+      <w>135</w>
+      <h>81</h>
+    </coordinates>
+    <panel_attributes>*UserAccount*
+--
++ Username: string
++ Password: string
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1323</x>
+      <y>657</y>
+      <w>288</w>
+      <h>189</h>
+    </coordinates>
+    <panel_attributes>*Client*
+--
+- clientSocket: TcpClient
++ Authenticated: bool
++ Stream: BinaryStream
++ User: UserAccount
+--
+- StartClientThread(): void
++ Client(clientSocket: TcpClient)
+- ClientThread(): void
++ DisplayString(s: string): void
+- ProcessCommand(message: string): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>432</x>
+      <y>0</y>
+      <w>432</w>
+      <h>162</h>
+    </coordinates>
+    <panel_attributes>*ClientAuthenticator*
+--
+--
+_+ Authenticate(client: Client, username: string, password: string): bool_
+_+ Register(client: Client, username: string, password: string): bool_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>630</x>
+      <y>504</y>
+      <w>216</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>/ICommand/
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
++ Description: string
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>531</x>
+      <y>234</y>
+      <w>315</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>*LoginCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
++ Login(client: Client, parameters: string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>729</x>
+      <y>405</y>
+      <w>27</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;110.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>216</x>
+      <y>486</y>
+      <w>315</w>
+      <h>180</h>
+    </coordinates>
+    <panel_attributes>*RegisterCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
+- Register(client: Client, parameters string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>522</x>
+      <y>540</y>
+      <w>126</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>120.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>306</x>
+      <y>702</y>
+      <w>387</w>
+      <h>189</h>
+    </coordinates>
+    <panel_attributes>*PrivateMessageCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
+--
+- SendPrivateMessage(client: Client, parameters string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>639</x>
+      <y>603</y>
+      <w>27</w>
+      <h>117</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1494</x>
+      <y>1026</y>
+      <w>297</w>
+      <h>171</h>
+    </coordinates>
+    <panel_attributes>*Database*
+--
+- DatabaseFile: string
+_- _database: Database_
++ UserAccounts: List&lt;UserAccount&gt;
++ ChatMessages: List&lt;ChatMessage&gt;
+--
+- Database()
+_- LoadDatabases(): Database_
++ SaveDatabases: void
+_+ GetDatabase(): Database_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1386</x>
+      <y>1062</y>
+      <w>126</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>120.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1530</x>
+      <y>882</y>
+      <w>162</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>*ChatMessage*
+--
++ FromUser: string
++ ToUser: string
++ Message: string
++ DateTime: Time
+--</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1638</x>
+      <y>972</y>
+      <w>27</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>990</x>
+      <y>216</y>
+      <w>198</w>
+      <h>81</h>
+    </coordinates>
+    <panel_attributes>*BetterConsole*
+--
+--
+_+ WriteLog_</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>1008</x>
+      <y>738</y>
+      <w>207</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>*BinaryStream*
+--
++ Reader: BinaryReader
++ Writer: BinaryWriter
+--
++ BinaryStream(Stream stream)</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1044</x>
+      <y>288</y>
+      <w>27</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;130.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>351</x>
+      <y>279</y>
+      <w>198</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>200.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>252</x>
+      <y>333</y>
+      <w>27</w>
+      <h>171</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;170.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>81</x>
+      <y>333</y>
+      <w>243</w>
+      <h>540</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>250.0;580.0;10.0;580.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1179</x>
+      <y>261</y>
+      <w>243</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;250.0;10.0;250.0;130.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>630</x>
+      <y>153</y>
+      <w>27</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>450</x>
+      <y>153</y>
+      <w>27</w>
+      <h>351</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;370.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1404</x>
+      <y>612</y>
+      <w>27</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1206</x>
+      <y>774</y>
+      <w>135</w>
+      <h>27</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>130.0;10.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1332</x>
+      <y>837</y>
+      <w>27</w>
+      <h>216</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;220.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>450</x>
+      <y>909</y>
+      <w>351</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*HelpCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
++ Description: string
+--
+- ShowHelp(client: Client, parameters: string[]): void</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>756</x>
+      <y>603</y>
+      <w>27</w>
+      <h>324</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;340.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>639</x>
+      <y>1062</y>
+      <w>297</w>
+      <h>126</h>
+    </coordinates>
+    <panel_attributes>*ListUsersCommand*
+--
++ Action: Action&lt;Client, string[]&gt;
++ ClientMustBeAuthenticated: bool
++ Command: string
++ Description: string
+--
+- ListUsers(client: Client, parameters: string[])
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>810</x>
+      <y>603</y>
+      <w>27</w>
+      <h>477</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;510.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1566</x>
+      <y>837</y>
+      <w>27</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1656</x>
+      <y>612</y>
+      <w>27</w>
+      <h>288</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;300.0;10.0;10.0</additional_attributes>
+  </element>
+</diagram>

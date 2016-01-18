@@ -1,1 +1,1 @@
-![server](server.png)
+![spserver](spserver.png)
