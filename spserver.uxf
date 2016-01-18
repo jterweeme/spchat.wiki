@@ -4,10 +4,10 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>891</x>
-      <y>405</y>
-      <w>297</w>
-      <h>189</h>
+      <x>1548</x>
+      <y>162</y>
+      <w>198</w>
+      <h>126</h>
     </coordinates>
     <panel_attributes>*Program*
 --
@@ -19,9 +19,9 @@ _+ Main(args: string[]): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1323</x>
-      <y>378</y>
-      <w>387</w>
+      <x>1350</x>
+      <y>324</y>
+      <w>396</w>
       <h>243</h>
     </coordinates>
     <panel_attributes>*Server*
@@ -46,19 +46,19 @@ _+ GetServer(): Server_
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1179</x>
-      <y>513</y>
-      <w>162</w>
-      <h>27</h>
+      <x>1656</x>
+      <y>279</y>
+      <w>27</w>
+      <h>63</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>160.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
       <x>0</x>
-      <y>216</y>
+      <y>162</y>
       <w>360</w>
       <h>126</h>
     </coordinates>
@@ -78,7 +78,7 @@ _+ GetInterpreter(): CommandInterpreter_
     <id>UMLClass</id>
     <coordinates>
       <x>1260</x>
-      <y>1035</y>
+      <y>963</y>
       <w>135</w>
       <h>81</h>
     </coordinates>
@@ -93,8 +93,8 @@ _+ GetInterpreter(): CommandInterpreter_
     <id>UMLClass</id>
     <coordinates>
       <x>1323</x>
-      <y>657</y>
-      <w>288</w>
+      <y>603</y>
+      <w>261</w>
       <h>189</h>
     </coordinates>
     <panel_attributes>*Client*
@@ -114,10 +114,10 @@ _+ GetInterpreter(): CommandInterpreter_
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>432</x>
+      <x>738</x>
       <y>0</y>
       <w>432</w>
-      <h>162</h>
+      <h>108</h>
     </coordinates>
     <panel_attributes>*ClientAuthenticator*
 --
@@ -130,7 +130,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>UMLClass</id>
     <coordinates>
       <x>630</x>
-      <y>504</y>
+      <y>450</y>
       <w>216</w>
       <h>108</h>
     </coordinates>
@@ -148,7 +148,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>UMLClass</id>
     <coordinates>
       <x>531</x>
-      <y>234</y>
+      <y>180</y>
       <w>315</w>
       <h>180</h>
     </coordinates>
@@ -165,7 +165,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>Relation</id>
     <coordinates>
       <x>729</x>
-      <y>405</y>
+      <y>351</y>
       <w>27</w>
       <h>117</h>
     </coordinates>
@@ -176,7 +176,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>UMLClass</id>
     <coordinates>
       <x>216</x>
-      <y>486</y>
+      <y>432</y>
       <w>315</w>
       <h>180</h>
     </coordinates>
@@ -193,7 +193,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>Relation</id>
     <coordinates>
       <x>522</x>
-      <y>540</y>
+      <y>486</y>
       <w>126</w>
       <h>27</h>
     </coordinates>
@@ -204,7 +204,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>UMLClass</id>
     <coordinates>
       <x>306</x>
-      <y>702</y>
+      <y>648</y>
       <w>387</w>
       <h>189</h>
     </coordinates>
@@ -221,7 +221,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>Relation</id>
     <coordinates>
       <x>639</x>
-      <y>603</y>
+      <y>549</y>
       <w>27</w>
       <h>117</h>
     </coordinates>
@@ -232,7 +232,7 @@ _+ Register(client: Client, username: string, password: string): bool_</panel_at
     <id>UMLClass</id>
     <coordinates>
       <x>1494</x>
-      <y>1026</y>
+      <y>972</y>
       <w>297</w>
       <h>171</h>
     </coordinates>
@@ -253,7 +253,7 @@ _+ GetDatabase(): Database_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1386</x>
-      <y>1062</y>
+      <y>999</y>
       <w>126</w>
       <h>27</h>
     </coordinates>
@@ -263,8 +263,8 @@ _+ GetDatabase(): Database_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1530</x>
-      <y>882</y>
+      <x>1620</x>
+      <y>738</y>
       <w>162</w>
       <h>99</h>
     </coordinates>
@@ -280,21 +280,21 @@ _+ GetDatabase(): Database_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1638</x>
-      <y>972</y>
+      <x>1710</x>
+      <y>828</y>
       <w>27</w>
-      <h>72</h>
+      <h>162</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;160.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>990</x>
-      <y>216</y>
+      <x>1287</x>
+      <y>162</y>
       <w>198</w>
-      <h>81</h>
+      <h>117</h>
     </coordinates>
     <panel_attributes>*BetterConsole*
 --
@@ -306,7 +306,7 @@ _+ WriteLog_</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>1008</x>
-      <y>738</y>
+      <y>684</y>
       <w>207</w>
       <h>108</h>
     </coordinates>
@@ -321,19 +321,19 @@ _+ WriteLog_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1044</x>
-      <y>288</y>
-      <w>27</w>
-      <h>135</h>
+      <x>1476</x>
+      <y>225</y>
+      <w>90</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;130.0</additional_attributes>
+    <additional_attributes>10.0;10.0;80.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>351</x>
-      <y>279</y>
+      <y>225</y>
       <w>198</w>
       <h>27</h>
     </coordinates>
@@ -344,7 +344,7 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>252</x>
-      <y>333</y>
+      <y>279</y>
       <w>27</w>
       <h>171</h>
     </coordinates>
@@ -355,7 +355,7 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>81</x>
-      <y>333</y>
+      <y>279</y>
       <w>243</w>
       <h>540</h>
     </coordinates>
@@ -365,19 +365,19 @@ _+ WriteLog_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1179</x>
-      <y>261</y>
-      <w>243</w>
-      <h>135</h>
+      <x>1440</x>
+      <y>270</y>
+      <w>27</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;250.0;10.0;250.0;130.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;60.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>630</x>
-      <y>153</y>
+      <x>774</x>
+      <y>99</y>
       <w>27</w>
       <h>99</h>
     </coordinates>
@@ -388,18 +388,18 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>450</x>
-      <y>153</y>
-      <w>27</w>
-      <h>351</h>
+      <y>63</y>
+      <w>306</w>
+      <h>387</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;370.0</additional_attributes>
+    <additional_attributes>320.0;10.0;10.0;10.0;10.0;410.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
       <x>1404</x>
-      <y>612</y>
+      <y>558</y>
       <w>27</w>
       <h>63</h>
     </coordinates>
@@ -410,7 +410,7 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1206</x>
-      <y>774</y>
+      <y>720</y>
       <w>135</w>
       <h>27</h>
     </coordinates>
@@ -421,18 +421,18 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>1332</x>
-      <y>837</y>
+      <y>783</y>
       <w>27</w>
-      <h>216</h>
+      <h>198</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;10.0;10.0;220.0</additional_attributes>
+    <additional_attributes>10.0;10.0;10.0;200.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
       <x>450</x>
-      <y>909</y>
+      <y>855</y>
       <w>351</w>
       <h>126</h>
     </coordinates>
@@ -450,7 +450,7 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>756</x>
-      <y>603</y>
+      <y>549</y>
       <w>27</w>
       <h>324</h>
     </coordinates>
@@ -461,7 +461,7 @@ _+ WriteLog_</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>639</x>
-      <y>1062</y>
+      <y>1008</y>
       <w>297</w>
       <h>126</h>
     </coordinates>
@@ -480,7 +480,7 @@ _+ WriteLog_</panel_attributes>
     <id>Relation</id>
     <coordinates>
       <x>810</x>
-      <y>603</y>
+      <y>549</y>
       <w>27</w>
       <h>477</h>
     </coordinates>
@@ -490,23 +490,111 @@ _+ WriteLog_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1566</x>
-      <y>837</y>
-      <w>27</w>
-      <h>63</h>
+      <x>1575</x>
+      <y>765</y>
+      <w>63</w>
+      <h>27</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+    <additional_attributes>50.0;10.0;10.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1656</x>
-      <y>612</y>
+      <x>1692</x>
+      <y>558</y>
       <w>27</w>
-      <h>288</h>
+      <h>198</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;300.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;200.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1323</x>
+      <y>270</y>
+      <w>27</w>
+      <h>351</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;370.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1440</x>
+      <y>558</y>
+      <w>27</w>
+      <h>63</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;50.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>306</x>
+      <y>279</y>
+      <w>1035</w>
+      <h>378</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;130.0;630.0;130.0;630.0;400.0;1130.0;400.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>54</x>
+      <y>279</y>
+      <w>414</w>
+      <h>666</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>440.0;720.0;10.0;720.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>27</x>
+      <y>279</y>
+      <w>630</w>
+      <h>819</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>680.0;890.0;10.0;890.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1503</x>
+      <y>783</y>
+      <w>27</w>
+      <h>207</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>10.0;210.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>981</x>
+      <y>99</y>
+      <w>531</w>
+      <h>990</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>570.0;1080.0;10.0;1080.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>909</x>
+      <y>99</y>
+      <w>369</w>
+      <h>900</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>390.0;980.0;10.0;980.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>

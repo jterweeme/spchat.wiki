@@ -4,9 +4,9 @@
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>340</x>
-      <y>450</y>
-      <w>120</w>
+      <x>980</x>
+      <y>510</y>
+      <w>110</w>
       <h>70</h>
     </coordinates>
     <panel_attributes>*Program*
@@ -18,7 +18,7 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>510</x>
+      <x>480</x>
       <y>360</y>
       <w>460</w>
       <h>250</h>
@@ -43,19 +43,19 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>450</x>
-      <y>480</y>
-      <w>80</w>
+      <x>930</x>
+      <y>550</y>
+      <w>70</w>
       <h>30</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>60.0;10.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0</additional_attributes>
   </element>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>260</x>
-      <y>650</y>
+      <x>470</x>
+      <y>660</y>
       <w>370</w>
       <h>210</h>
     </coordinates>
@@ -75,7 +75,7 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>880</x>
+      <x>890</x>
       <y>670</y>
       <w>410</w>
       <h>120</h>
@@ -92,9 +92,9 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1080</x>
+      <x>1110</x>
       <y>500</y>
-      <w>180</w>
+      <w>170</w>
       <h>80</h>
     </coordinates>
     <panel_attributes>*ConnectInformation*
@@ -107,7 +107,7 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1140</x>
+      <x>1170</x>
       <y>570</y>
       <w>30</w>
       <h>120</h>
@@ -118,8 +118,8 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>720</x>
-      <y>190</y>
+      <x>1030</x>
+      <y>360</y>
       <w>230</w>
       <h>100</h>
     </coordinates>
@@ -134,13 +134,13 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>800</x>
-      <y>280</y>
-      <w>30</w>
-      <h>100</h>
+      <x>930</x>
+      <y>430</y>
+      <w>120</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;-</panel_attributes>
-    <additional_attributes>10.0;80.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;10.0;100.0;10.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
@@ -156,12 +156,12 @@ _+ Main(): void_</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>540</x>
+      <x>670</x>
       <y>600</y>
       <w>30</w>
-      <h>70</h>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>10.0;50.0;10.0;10.0</additional_attributes>
+    <additional_attributes>10.0;60.0;10.0;10.0</additional_attributes>
   </element>
 </diagram>
